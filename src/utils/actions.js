@@ -1,0 +1,7 @@
+const ACTION_TYPES = {
+    ADD_TODO: 'ADD_TODO',
+    DELETE_TODO: 'DELETE_TODO',
+    CHANGE_STATUS: 'CHANGE_STATUS'
+}
+
+export default ACTION_TYPES
